@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ui/main.qml</file>
+        <file>ui/Dashboard.qml</file>
+        <file>ui/Navigation.qml</file>
+        <file>ui/MediaPlayer.qml</file>
+        <file>ui/Settings.qml</file>
+        <file>ui/components/CircularGauge.qml</file>
+    </qresource>
+</RCC>

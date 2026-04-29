@@ -1,0 +1,10 @@
+release/main.o
+release/VehicleManager.o
+release/HardwareInterface.o
+release/VehicleData.o
+release/Logger.o
+release/qrc_qml.o
+release/moc_VehicleManager.o
+release/moc_HardwareInterface.o
+release/moc_VehicleData.o
+release/moc_Logger.o

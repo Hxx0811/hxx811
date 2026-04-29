@@ -1,0 +1,10 @@
+debug/main.o
+debug/VehicleManager.o
+debug/HardwareInterface.o
+debug/VehicleData.o
+debug/Logger.o
+debug/qrc_qml.o
+debug/moc_VehicleManager.o
+debug/moc_HardwareInterface.o
+debug/moc_VehicleData.o
+debug/moc_Logger.o
